@@ -36,4 +36,4 @@ This pipeline simulates the workflow of a Data Analyst investigating market tren
 * `README.md` — Project roadmap and high-level brief.
 
 ---
-*For a full overview of my analytic workflow, interactive reporting dashboards, and case studies, check out my **[Notion Portfolio](ВСТАВТЕ_СЮДИ_ПОСИЛАННЯ_НА_ВАШ_NOTION)**.*
+*For a full overview of my analytic workflow, interactive reporting dashboards, and case studies, check out my **[Notion Portfolio](https://potent-quotation-9f2.notion.site/37873967d031800abd39c35bda1bdd0d?v=37873967d031802c8215000c98a0e61b&source=copy_link)**.*
